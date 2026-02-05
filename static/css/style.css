@@ -1,0 +1,14 @@
+body{
+    front-family:arial;
+    background-color: blanchedalmond;
+}
+table {
+     width: 100px;
+     border-collapse: collapse;
+     background-color: chocolate;
+}
+th, td {
+    border: 2px;
+    padding: 10px;
+    text-align:center;
+}
